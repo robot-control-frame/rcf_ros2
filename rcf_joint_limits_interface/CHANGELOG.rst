@@ -2,6 +2,9 @@
 Changelog for package rcf_joint_limits_interface
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.0.2 (2026-11-16)
 ------------------
 
