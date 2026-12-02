@@ -12,6 +12,9 @@
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>yaml-cpp</depend>
   <depend>ament_index_cpp</depend>
   <depend>rcf_hardware_interface</depend>
   <depend>rcf_standard_driver_interface</depend>
