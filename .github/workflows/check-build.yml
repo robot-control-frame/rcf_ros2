@@ -58,7 +58,7 @@ jobs:
             deb="ros-jazzy-${p//_/-}"
             ver="$(printf '%s\n' "$idx" | awk -v want="Package: $deb" '
               $0 == want { inside = 1; next }
-              inside && /^Version:/ { print $2; exit }
+              inside && /^Version:/ { print $2; inside = 0; next }
               inside && /^$/ { inside = 0 }
             ')"
             if [ -z "$ver" ]; then
